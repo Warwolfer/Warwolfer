@@ -16,5 +16,9 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Warwolfer/Warwolfer/cards/weekly-dark.svg">
   <img src="https://raw.githubusercontent.com/Warwolfer/Warwolfer/cards/weekly-light.svg" width="400" alt="Weekly rhythm">
 </picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Warwolfer/Warwolfer/cards/streaks-dark.svg">
+  <img src="https://raw.githubusercontent.com/Warwolfer/Warwolfer/cards/streaks-light.svg" width="400" alt="Streaks">
+</picture>
 </p>
 <!-- cool-readme:end -->
