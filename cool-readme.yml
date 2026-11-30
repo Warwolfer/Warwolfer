@@ -1,6 +1,6 @@
 # Settings: https://github.com/pedrocatalao/github-cool-readme#settings
 user: Warwolfer
-show: [summary, languages, contributions, weekly, about]
+show: [summary, languages, weekly]
 count:
   private: true
   orgs: true
